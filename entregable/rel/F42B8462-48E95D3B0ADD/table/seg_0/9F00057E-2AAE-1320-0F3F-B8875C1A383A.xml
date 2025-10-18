@@ -1,0 +1,124 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9F00057E-2AAE-1320-0F3F-B8875C1A383A" name="ENVIOS">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>C27565A4-CDFA-050F-AC06-DBE99C34EAC3</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="envio_id" id="9F5774CF-3207-5F24-70B1-EA18A9676C2D">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>202729D7-0CE9-E754-EE05-89CD6605A380</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_envio" id="FE460A39-65BE-96F8-13CA-8B400115F6D6">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>6D54EEE3-2E50-41EE-74F8-97D8DC02AE2E</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion_envio" id="E94FD4CD-D965-201A-ED48-A700D86005BF">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>CB7D70CD-5225-4402-511A-A07B0F8C3783</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="empresa_envio" id="8EA7E500-7EC9-FA54-1A88-DED4EDF0C8A1">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>433DA6D9-336E-75B4-63C5-CAA7A8B56488</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado_envio" id="74D322A2-45E6-8076-35CD-3D76EC35F8E3">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>4982A9DE-7B76-58E9-5F76-FEE9658E711D</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PEDIDOS_pedido_id" id="0B33CCF1-8CF1-0C8B-0EC9-8A5A7C3EC001">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>871DA390-1C70-8873-3FCE-1991CC7CBBF8</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7192A642-28F4-8150-DE7C-FD83EC1673F3" referredColumn="80162972-A367-0356-B65F-BE217399BCC9"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7213FA82-142F-D98D-975D-FFAA96285867" name="ENVIOS_PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>04C8C2DB-8A5E-A240-DB74-AFE626BA1BBA</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9F5774CF-3207-5F24-70B1-EA18A9676C2D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="113FB34C-43A8-6752-6FAE-B138BF18BB7B" name="ENVIOS__IDX">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>54E43223-3507-6D00-D429-35FA812FF6AF</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="0B33CCF1-8CF1-0C8B-0EC9-8A5A7C3EC001"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A4EF06BF-3039-D57B-DF21-DBE7F912B100" name="ENVIOS_PEDIDOS_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>54E43223-3507-6D00-D429-35FA812FF6AF</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0B33CCF1-8CF1-0C8B-0EC9-8A5A7C3EC001"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

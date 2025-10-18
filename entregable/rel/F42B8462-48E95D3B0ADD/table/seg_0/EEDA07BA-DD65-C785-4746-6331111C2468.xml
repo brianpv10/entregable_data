@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EEDA07BA-DD65-C785-4746-6331111C2468" name="CATEGORIAS">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>EA3E2F85-2297-DB74-F225-9238B59C5783</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="categoria_id" id="2ADDCB2C-DA23-0883-6E7E-F5A8AC134141">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>A0554EED-E066-F806-AE39-9346E4D537F4</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="08263A97-885F-3F5C-FA61-8B202A236579">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>2883C65E-401C-D77B-8DFB-DBF396A99CB7</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="505A4570-4C7D-EFCF-0CB8-D0456F5298B9">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>776932E1-2366-6690-FC4B-3E6584B6A4D1</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3C367A86-259C-E8BC-68E4-733FE8EB2F5B" name="CATEGORIAS_PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>6E9CD3D7-D4CB-0097-AA5E-D79FB810125F</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2ADDCB2C-DA23-0883-6E7E-F5A8AC134141"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

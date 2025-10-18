@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F943DE22-EEF7-E4A8-D420-5A9147AA0F9B" name="DETALLE_PEDIDO">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:57:25 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="detalle_id" id="C224AFC3-E943-BC99-5EE2-69ECD5705068">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:57:48 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cantidad" id="75AE634D-2F2C-EEF7-64F2-21DA9525049D">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:58:10 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="precio_venta" id="E72A79BD-B683-42F4-9664-F910B6EA23D0">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:58:36 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pedido_id" id="DBC21CED-E84F-8345-4E9A-A64D860B71E0">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:29:45 UTC</createdTime>
+<generatorID>2C001778-A55B-D76A-92DD-5D855DC32FCD</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<referedAttribute>3F07267F-7556-4589-F44C-072413828F91</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="producto_id" id="3E030D28-441D-747F-6AD7-5C63E4EBB643">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:52:25 UTC</createdTime>
+<generatorID>EF808DDB-049B-17B4-85F4-97B80EF68939</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<referedAttribute>21F90042-44D0-F357-FBCD-165691A089DA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="718DFF6C-58B5-80ED-939A-B8E087524346" name="DETALLE_PEDIDO PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:58:08 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C224AFC3-E943-BC99-5EE2-69ECD5705068</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

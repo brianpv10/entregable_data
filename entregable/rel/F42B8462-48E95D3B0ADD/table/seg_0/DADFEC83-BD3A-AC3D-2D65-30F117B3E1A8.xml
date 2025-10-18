@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DADFEC83-BD3A-AC3D-2D65-30F117B3E1A8" name="EMPLEADOS">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>4DB4CFD1-8F82-FAA5-7953-D9E7F9696670</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="empleado_id" id="EFDA4FC8-4BAF-EAD2-7A3F-5680C073CFD4">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>C062C88B-D020-4EFC-D668-4B5AEDBA3351</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="1E31BD8B-7E08-96CF-FC30-1FED1228886F">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>0B4642D0-89AB-FC65-4A43-7C2CF450AA12</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="apellido" id="A90BF3E8-8617-5E26-E353-14AB69CEBC7A">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>C440AD18-DF57-E779-FF3F-2780435727E2</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cargo" id="DBFDBD4E-C9F3-86D6-F9E0-5DC65A93D922">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>C172A525-147E-6D44-C598-5021A9EC2424</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="salario" id="DDD42401-B686-294C-0691-20EBEE73761C">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>3E1F2A1C-943F-4304-5AA3-6C3388A1A405</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_contrato" id="B2481966-CC70-B0AF-1A79-C9095ED73232">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>F8042D07-D20D-178F-9D44-E3D3DAE6E5B8</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4EC986DC-F8B7-01BE-8B70-3ACBA25AABAB" name="EMPLEADOS_PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>6D50C835-9480-283C-3B31-AA4272D87F5A</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EFDA4FC8-4BAF-EAD2-7A3F-5680C073CFD4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

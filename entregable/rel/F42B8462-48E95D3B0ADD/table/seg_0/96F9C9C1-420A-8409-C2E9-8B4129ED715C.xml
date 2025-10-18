@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="96F9C9C1-420A-8409-C2E9-8B4129ED715C" name="CARRITO">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 05:16:08 UTC</createdTime>
+<generatorID>39EB5A34-4210-4016-BD41-0ED5F4136C87</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<ordsAlias>carritov2</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="carrito_id" id="A1F11F19-5F05-F5BC-F57F-01C660A79DFD">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 05:16:08 UTC</createdTime>
+<generatorID>BFBC95C0-439D-43EA-3F4E-61A01BCA4CC5</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_creacion1" id="B465559C-470D-A806-6924-73BBB1DBB7F9">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 05:16:08 UTC</createdTime>
+<generatorID>EC7DF53D-7141-B68B-CEF4-845602AF2D6F</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CLIENTES_cliente_id" id="8EE1110A-2FCC-5197-7EE0-295645407176">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 05:16:08 UTC</createdTime>
+<generatorID>44505A93-8827-5E7F-D89A-79FBCDBCAB7A</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="99EC1DC2-9CBF-6553-55E0-855389D4CCAF" referredColumn="34BA3CC5-E890-0046-CF49-76B07C14CA0E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BE962627-FBAE-CFFB-7FAB-ECCB97CCFAD3" name="CARRITOv1_PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 05:16:08 UTC</createdTime>
+<generatorID>C242761B-44C3-502C-7E5E-4C7292FB06DC</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A1F11F19-5F05-F5BC-F57F-01C660A79DFD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AD088AD0-E1CC-B19E-C6D5-F45998F5DEE3" name="CARRITOv1__IDX">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 05:16:08 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>355CEBB7-A33E-DE13-54A8-713C71552DAE</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="8EE1110A-2FCC-5197-7EE0-295645407176"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F294F35C-193E-C7E8-AA89-3CF85E90B909" name="CARRITO_CLIENTES_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 05:16:08 UTC</createdTime>
+<generatorID>355CEBB7-A33E-DE13-54A8-713C71552DAE</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8EE1110A-2FCC-5197-7EE0-295645407176"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

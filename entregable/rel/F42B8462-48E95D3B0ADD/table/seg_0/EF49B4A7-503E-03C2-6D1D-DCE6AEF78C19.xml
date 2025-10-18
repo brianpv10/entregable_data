@@ -1,0 +1,138 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EF49B4A7-503E-03C2-6D1D-DCE6AEF78C19" name="PRODUCTOS">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>345EE4A8-52BC-9352-EEB1-2DF354AF0536</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="producto_id" id="496C8093-5C6B-6536-15F6-5E942909E280">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>21F90042-44D0-F357-FBCD-165691A089DA</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="1BCC128D-B5E5-9789-6D98-94BBEECA01A7">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>5656118A-F030-311E-0224-E73B546CB654</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="44C9338C-ACF3-1219-08D1-9AC726C74F3B">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>AF07570D-6341-2692-9527-B11D32388CF6</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>255 CHAR</dataTypeSize>
+<ownDataTypeParameters>255 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="precio" id="FFCCCB0A-F8E8-2407-0B1B-C391B63E0D9B">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>73BA04BB-4062-043C-AB6F-BF91D61F155E</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="stock" id="50ADDD0B-ABB8-BF05-4C21-91E29DE5A74F">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>A5FE61BB-0E86-0FE4-C1A3-B8CCE6DAB7DD</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CATEGORIAS_categoria_id" id="9B4EDCE3-F818-4C41-C8A0-C29649A8A03C">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>E38B3546-415F-A877-AD6A-006322C2DB63</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8BEC28DB-21F1-6ADD-C12D-99961C5AD5DB" referredColumn="2ADDCB2C-DA23-0883-6E7E-F5A8AC134141"/>
+</associations>
+</Column>
+<Column name="MARCAS_marca_id2" id="CF19AF7A-F891-C5EC-8965-2671ADACC333">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>FB35DE17-BEC3-381D-4741-9BC6AF251460</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="932EA5F9-5752-27C6-1192-029051DAEF43" referredColumn="E303FD40-8BC8-D209-7C80-EEE71B4CEA60"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="01408E13-D9FF-21F1-E639-26ABEC58B181" name="PRODUCTOS_PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>BCE0C3EB-B5E6-4BCF-363D-5A5A1AF3982B</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="496C8093-5C6B-6536-15F6-5E942909E280"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4CE26B74-EA8C-B23E-A834-5DF8536796AC" name="PRODUCTOS_CATEGORIAS_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>76A7A6CB-EC1D-495F-D66C-773D011600F0</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9B4EDCE3-F818-4C41-C8A0-C29649A8A03C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5127275E-5223-DFE1-60EB-5D6D20EBBBAC" name="PRODUCTOS_MARCAS_FKv2">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>32C0A1CB-5679-7547-7C33-AC227EE41847</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CF19AF7A-F891-C5EC-8965-2671ADACC333"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

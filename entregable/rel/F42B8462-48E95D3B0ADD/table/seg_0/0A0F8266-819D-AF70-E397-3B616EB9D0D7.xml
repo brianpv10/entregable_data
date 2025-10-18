@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0A0F8266-819D-AF70-E397-3B616EB9D0D7" name="FACTURAS">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>0C2E86CA-97D3-D5C9-B96D-AAFE6242E716</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="factura_id" id="211B7715-1139-64FB-0B82-A616A81DC088">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>C7702C4F-584C-8556-EFBF-7DF2A0738108</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_emision" id="565A448A-15AD-6FAB-C2D2-8F26EB819C12">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>E0EBB865-2EA5-A04A-9B43-6BF9AA834F5C</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="total" id="72E282AB-9EC0-E273-6DFF-1A4CB41CA83E">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>950A9AFF-9B8B-FDFE-89A1-92DFD52E93AD</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PEDIDOS_pedido_id" id="243BADCD-E0AA-F7E8-28AE-2F9DBFC7184C">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>9F2934FA-1FB3-1E32-D030-B0BC4A4F7932</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6645C20C-2190-68B7-F160-5B84B76E7D42" referredColumn="80162972-A367-0356-B65F-BE217399BCC9"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9AF51DB9-9B32-3620-C0F2-826CC5F39E69" name="FACTURAS_PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>1D336C44-D465-131F-6633-CC9112F34BCB</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="211B7715-1139-64FB-0B82-A616A81DC088"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="416701BC-A9A7-F83A-B7B1-A7FD0098270A" name="FACTURAS__IDX">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>9D956229-7019-1D47-9019-47A7F5044253</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="243BADCD-E0AA-F7E8-28AE-2F9DBFC7184C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="900A293E-9977-43DA-C3B4-FAB13136C629" name="FACTURAS_PEDIDOS_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>9D956229-7019-1D47-9019-47A7F5044253</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="243BADCD-E0AA-F7E8-28AE-2F9DBFC7184C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

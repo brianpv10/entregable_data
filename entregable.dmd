@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="entregable" id="B363AD0B-F413-7F9F-9012-C4CD9E9D26D4" version="3.5">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:40:14 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>B363AD0B-F413-7F9F-9012-C4CD9E9D26D4</designId>
+</OSDM_Design>

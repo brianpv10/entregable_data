@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="383C5EDD-2A2E-2F05-E264-3E6DA1AA0A53" name="PEDIDOS">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:56:03 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="pedido_id" id="3F07267F-7556-4589-F44C-072413828F91">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:56:22 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha" id="9459662C-190A-A892-88CA-346100DFC003">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:56:39 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="4D024C8E-17F7-A020-BAF6-FEC964203824">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:56:57 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cliente_id" id="C0619556-7E01-FD07-BF1D-2619CFD355BF">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:49:38 UTC</createdTime>
+<generatorID>BFFBF88D-0752-ADC3-8760-C9DB0F3B9FEA</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<referedAttribute>53087B7B-D0D6-C8B5-5266-1BEFD48056EB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="empleado_id" id="D1B26380-8689-0F25-44B1-212FB311BCDE">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:54:47 UTC</createdTime>
+<generatorID>EF96BF78-47E0-A27F-D800-6B75C2029183</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="true"/>
+</engineerTo>
+<referedAttribute>C062C88B-D020-4EFC-D668-4B5AEDBA3351</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A5FE60F6-4311-4339-F681-2B35A10DA01A" name="PEDIDOS PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 18:56:35 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="F42B8462-6D6D-373F-A57D-48E95D3B0ADD" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3F07267F-7556-4589-F44C-072413828F91</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

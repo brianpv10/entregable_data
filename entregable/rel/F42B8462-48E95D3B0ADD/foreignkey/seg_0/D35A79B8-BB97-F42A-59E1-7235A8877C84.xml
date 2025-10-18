@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D35A79B8-BB97-F42A-59E1-7235A8877C84" containerWithKeyObject="C2E21656-1919-5C31-601F-9B7CF1F9B22A" localFKIndex="A4947EAC-4441-5318-AE92-2BB7126D5D63" name="HISTORIAL_VENTAS_PEDIDOS_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>549A45B5-6E81-A992-5AE0-0621B9AA51CF</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<referredTableLongName>PEDIDOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>7532A564-BAE7-EACF-8B86-CB3272B03E3A</referredTableID>
+<keyObject>66A795E1-BD13-CB71-3CFA-DDE7C8923AF2</keyObject>
+<referredKeyID>66A795E1-BD13-CB71-3CFA-DDE7C8923AF2</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>pedido_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

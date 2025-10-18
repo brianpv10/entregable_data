@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="ABADF711-6C78-EDCC-0313-B6C579D7ABC5" containerWithKeyObject="154E8035-68E8-7930-6D03-67836759D7A0" localFKIndex="C0684096-56EB-0CB7-1E14-35D2D3717EC2" name="DETALLE_PEDIDO_PRODUCTOS_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>EF808DDB-049B-17B4-85F4-97B80EF68939</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<referredTableLongName>PRODUCTOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>EF49B4A7-503E-03C2-6D1D-DCE6AEF78C19</referredTableID>
+<keyObject>01408E13-D9FF-21F1-E639-26ABEC58B181</keyObject>
+<referredKeyID>01408E13-D9FF-21F1-E639-26ABEC58B181</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>producto_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

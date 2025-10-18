@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C6E2C208-5808-DC23-D97E-9628CC58F29C" name="INVENTARIO">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>52D3EFE9-AC51-876E-B455-9E83A4FC4624</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="inventario_id" id="82FA70BB-C59D-3850-E4B0-F7C9A2B8BB05">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>C2CFDAE5-5191-8C2B-A912-9CDF8E31E293</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="stock_actual" id="68460A27-D062-1923-1F24-9C318E444336">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>E7056BD0-4E05-F256-3F1A-317BFD7350B5</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="stock_minimo" id="47DF61E7-BBCA-8673-78EE-6050B3744E9D">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>7E4E5282-F003-6B79-2D8B-09C5C0A1D150</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRODUCTOS_producto_id" id="E5904589-31CC-44FB-228F-6FD2E9925F31">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>35B5F164-A5FE-8F14-F740-B1C98E91F2A6</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FC72A5C0-5075-D198-3A03-D52D5B2FCF29" referredColumn="496C8093-5C6B-6536-15F6-5E942909E280"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2FE70D5B-597A-E7E7-4678-867179808650" name="INVENTARIO__IDX">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>56CF12DE-34DB-0CB8-709C-7F9AFAC63318</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="E5904589-31CC-44FB-228F-6FD2E9925F31"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E7D06125-67AD-9907-69B5-6D74F12D5EE0" name="INVENTARIO_PRODUCTOS_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>56CF12DE-34DB-0CB8-709C-7F9AFAC63318</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E5904589-31CC-44FB-228F-6FD2E9925F31"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

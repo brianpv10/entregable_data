@@ -1,0 +1,136 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="114EFFCF-39BD-860B-095A-EC86303667E4" name="USUARIOS">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>F0CDC581-0F27-4372-A0C6-D28267AA16BF</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="usuario_id" id="E9E998D4-B830-FBBB-9D28-93A464018734">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>BA7881C2-B8A3-45B6-6B91-B3BC4FD28B92</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="username" id="DDDC7FC6-08A5-1D6B-C126-59EE2BB8A82A">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>C564C6D1-1A35-E45D-21C1-D1A18F772129</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="password" id="78A51623-7573-B5F0-353A-768BAF1B3546">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>EBAB3D66-5C99-5E96-5A6C-771C3BCFC5DA</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rol" id="EE328926-8E53-91EE-CEC3-84C8ECE509D7">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>CB86632E-90D8-2DA4-9684-11F582CFEDDC</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CLIENTES_cliente_id" id="7E298179-FDBD-504C-9FD1-719FE8F794C8">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>38CE47E1-419F-AC46-EBE2-35A8ABD0F301</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6C409C81-194E-0919-13A1-DF4659360FAC" referredColumn="34BA3CC5-E890-0046-CF49-76B07C14CA0E"/>
+</associations>
+</Column>
+<Column name="ROLES_rol_id" id="7F16D8D5-C122-E08C-C360-62BE82336646">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>1D37B4DA-66B5-9C9E-8157-156740E4F249</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CF69A0BA-D1B9-4AD4-02E9-655417DDB91C" referredColumn="56725E05-7E71-589C-8056-8B06FFB8C7D3"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A76ABD40-F0DF-0E53-BF19-7CAE53FD2951" name="USUARIOS_PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>6642ABC6-110C-1ADC-039D-AE9A66D99156</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E9E998D4-B830-FBBB-9D28-93A464018734"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1FC59F0B-9319-3F70-2D7F-5C7EAC213711" name="USUARIOS__IDX">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>8955D42A-AA03-DED6-E45B-0B7951623976</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="7E298179-FDBD-504C-9FD1-719FE8F794C8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A547DB1D-1DAC-3604-0242-8934B1823441" name="USUARIOS_CLIENTES_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>8955D42A-AA03-DED6-E45B-0B7951623976</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7E298179-FDBD-504C-9FD1-719FE8F794C8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3D183B29-249F-4D77-F1F8-9FC3062B7FDE" name="USUARIOS_ROLES_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>BF9FF00F-B8E4-A293-158C-7D805BC09E27</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7F16D8D5-C122-E08C-C360-62BE82336646"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

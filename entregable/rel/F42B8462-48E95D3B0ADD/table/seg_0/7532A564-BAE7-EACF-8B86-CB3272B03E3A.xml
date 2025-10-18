@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7532A564-BAE7-EACF-8B86-CB3272B03E3A" name="PEDIDOS">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>383C5EDD-2A2E-2F05-E264-3E6DA1AA0A53</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pedido_id" id="80162972-A367-0356-B65F-BE217399BCC9">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>3F07267F-7556-4589-F44C-072413828F91</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha" id="04B6EF0F-2F80-F87B-C55A-5C055B0B7B56">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>9459662C-190A-A892-88CA-346100DFC003</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado" id="0B7F3C8E-5B65-0B26-424F-0E7EBF890C64">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>4D024C8E-17F7-A020-BAF6-FEC964203824</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CLIENTES_cliente_id" id="8D4C3573-DA0D-E8CA-C57C-C32F2F9B7226">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>C0619556-7E01-FD07-BF1D-2619CFD355BF</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9501EB07-B677-4331-6787-F93185E44A70" referredColumn="34BA3CC5-E890-0046-CF49-76B07C14CA0E"/>
+</associations>
+</Column>
+<Column name="EMPLEADOS_empleado_id" id="4579C9DF-9820-1861-9A37-B65AF054293C">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>D1B26380-8689-0F25-44B1-212FB311BCDE</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F190D322-3465-8599-CCFE-0303D58D3936" referredColumn="EFDA4FC8-4BAF-EAD2-7A3F-5680C073CFD4"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="66A795E1-BD13-CB71-3CFA-DDE7C8923AF2" name="PEDIDOS_PK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-14 19:47:20 UTC</createdTime>
+<generatorID>A5FE60F6-4311-4339-F681-2B35A10DA01A</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="80162972-A367-0356-B65F-BE217399BCC9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8A88478D-F7F4-3E8E-3520-551CCE1F5CAC" name="PEDIDOS_CLIENTES_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>BFFBF88D-0752-ADC3-8760-C9DB0F3B9FEA</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8D4C3573-DA0D-E8CA-C57C-C32F2F9B7226"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="055E2104-60D1-DE5C-7B54-46766268CCF9" name="PEDIDOS_EMPLEADOS_FK">
+<createdBy>USER</createdBy>
+<createdTime>2025-10-15 04:55:39 UTC</createdTime>
+<generatorID>EF96BF78-47E0-A27F-D800-6B75C2029183</generatorID>
+<ownerDesignName>entregable</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4579C9DF-9820-1861-9A37-B65AF054293C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
